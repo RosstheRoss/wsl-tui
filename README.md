@@ -8,7 +8,7 @@ See [example config](./config_example.toml).
 
 ## Requirements
 
-- `go` 1.23
+- `go` 1.23 or greater
 - `wsl` if on Windows
 - `SSH` if on any other platform or on Windows built with the `nohost` tag.
 
